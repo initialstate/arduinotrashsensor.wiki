@@ -1,4 +1,4 @@
-![arduinoyunsupplies](https://cloud.githubusercontent.com/assets/10930201/8782110/dc0c0506-2ed8-11e5-9640-9f6376987aab.png)
+![arduinoyuntrashsupplies](https://cloud.githubusercontent.com/assets/10930201/9362931/0837ecba-4669-11e5-8004-2c2b41784b29.jpg)
 
 Here is a list of all the equipment that we will be using in this tutorial with links to where you can purchase each item.
 
