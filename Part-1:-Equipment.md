@@ -17,4 +17,4 @@ Here is a list of all the equipment that we will be using in this tutorial with 
 - **Some way to package your equipment**
     * I used a small cardboard box, scissors and duct tape
     
-[<< Part 1: Introduction](Introduction) - [Part 2: Setting up the Yun >>](Part-2.-Setting-up-the-Yun)
+[<< Part 1: Introduction](Home) - [Part 2: Setting up the Yun >>](Part-2.-Setting-up-the-Yun)
