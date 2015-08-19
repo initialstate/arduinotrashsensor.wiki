@@ -3,7 +3,7 @@
 
 #Introduction
 
-![arduinoyunmainpic](https://cloud.githubusercontent.com/assets/10930201/8780088/642f0972-2ecc-11e5-9c3f-3195ac4f5da8.png)
+![arduinoyuntrashmainpic](https://cloud.githubusercontent.com/assets/10930201/9362507/586fac84-4666-11e5-8d12-ede694502b51.png)
 
 Ever wonder how much trash you produce in a week? Want to know how fast you fill up your recycling bin? Kids telling you they've taken out the trash when they really haven't? Can't remember if you put the bag in the bin and it's trash day? 
 
