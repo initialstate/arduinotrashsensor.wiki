@@ -1,6 +1,6 @@
 ## Arduino Streaming Sensor Box
 
-- [Introduction](Introduction)
+- [Introduction](Home)
 - [**Part 1**: Equipment](Part-1.-Equipment)
 - [**Part 2**: Setting up the Yun](Part-2.-Setting-Up-The-Yun)
     - [SD Card Setup](Part-2.-SD-Card-Setup)
