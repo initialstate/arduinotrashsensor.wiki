@@ -1,0 +1,18 @@
+## Arduino Streaming Sensor Box
+
+- [Introduction](Home)
+- [**Part 1**: Equipment](Part-1.-Equipment)
+- [**Part 2**: Setting up the Yun](Part-2.-Setting-Up-The-Yun)
+    - [SD Card Setup](Part-2.-SD-Card-Setup)
+    - [Connecting To WiFi](Part-2.-Connecting-To-WiFi)
+    - [Installing the Arduino IDE and Libraries](Part-2.-Installing-the-Arduino-IDE-and-Libraries)
+- [**Part 3**: Adding Sensors](Part-3.-Adding-Sensors)
+    - [Wiring the Circuits](Part-3.-Wiring-the-Circuits)
+    - [Temperature and Humidity Sensor](Part-3.-Temperature-and-Humidity-Sensor)
+    - [PIR Motion Sensor](Part-3.-PIR-Motion-Sensor)
+    - [Light Sensor](Part-3.-Light-Sensor)
+- [**Part 4**: Putting it All Together](Part-4.-Putting-it-All-Together)
+    - [Initial State](Part-4.-Initial-State)
+    - [The Final Sketch](Part-4.-The-Final-Sketch)
+    - [Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
+    - [Put it in a Box](Part-4.-Put-it-in-a-Box)
