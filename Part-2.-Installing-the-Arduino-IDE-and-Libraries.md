@@ -13,4 +13,4 @@ This library is called "Grove_Ultrasonic_Ranger". [Go here and download the zip]
 Select the zip file you just downloaded and then click "Choose". All done!
 
 
-[<< Part 2: Connecting to WiFi ](Part-2.-Connecting-to-WiFi) - [Part 3: Adding Sensors >>](Part-3.-Adding-Sensors)
+[<< Part 2: Connecting to WiFi ](Part-2.-Connecting-to-WiFi) - [Part 3: Adding a Sensor >>](Part-3.-Adding-a-Sensor)
