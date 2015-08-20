@@ -1,4 +1,6 @@
-Communicating with your Arduino is mostly done through the Arduino IDE. This is how we upload sketches to the board that execute every time the board is powered on. Visit the [Arduino Software page](https://www.arduino.cc/en/main/software) and find your computer type in the list to the right of the current version of the IDE that is available. Download the zip file and unzip it to install.
+Communicating with your Arduino is mostly done through the Arduino IDE. This is how we upload sketches to the board that execute every time the board is powered on. _The awesome thing about the Yun is that we can upload sketches without being connected to your computer via USB cable._
+
+Visit the [Arduino Software page](https://www.arduino.cc/en/main/software) and find your computer type in the list to the right of the current version of the IDE that is available. Download the zip file and unzip it to install.
 
 Open the IDE with your Yun powered on. Click on _Tools_ and go to _Board_. Select "Arduino Yun" from the list. Still under _Tools_, go to _Port_ and select "Arduino at (IP address)" if using the independent power supply, or the "/dev/tty.usbmodem****" that reads "Arduino Yun" after it if using the USB cable.
 
