@@ -1,4 +1,4 @@
-![arduino yun trash breadboard](https://cloud.githubusercontent.com/assets/10930201/9390014/0ff7f3d4-4734-11e5-935c-b95d5d236ae2.png)
+![arduino yun trash breadboard](https://cloud.githubusercontent.com/assets/10930201/9392855/8255cf22-4744-11e5-90ed-62cd295807ab.png)
 
 **_Unplug power from your Yun before wiring up any circuit!!_**
 
@@ -8,4 +8,4 @@ Connect the SIG line of the Ultrasonic Ranger to one of the digital inputs (I us
 
 Power on your Yun once the ranger is wired up.
     
-[<< Part 3: Adding Sensors](Part-3.-Adding-Sensors) - [Part 3: Temperature and Humidity Sensor >>](Part-3.-Temperature-and-Humidity-Sensor)
+[<< Part 3: Adding Sensors](Part-3.-Adding-Sensors) - [Part 3: Ultrasonic Ranger >>](Part-3.-Ultrasonic-Ranger)
