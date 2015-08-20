@@ -9,6 +9,6 @@ An Arduino is perfect for this because it will run whatever sketch was last uplo
 
 A lot of sensors can be difficult to hook up without a large breadboard, and many of them require extra resistors or capacitors. Grove sensors don't have these issues because they have an easy breakout connector, and any required resistors and capacitors are already attached to the sensor board. 
 
-That being said, there are many different ways that you could implement this project, but I'm going to walk through how I set up my sensor box using a Yun and Grove sensors.
+> Note: A more "practical" way to implement this project (saving the Yun for a more intensive project and saving you money) would be to use a smaller microcontroller with the popular [ESP8266 WiFi module](https://www.sparkfun.com/products/13678). The problem with these lightweight WiFi modules is that they can't handle the TLS protocol which keeps your data safe during it's transportation over the internet. So, although we're only communicating whether or not the trash is full, other applications could pose a security risk. There is a way around this which involves putting together a router that acts as a sort of device "hub" that can take local data and secure it before shipping it over the internet. I hope to have a tutorial out on putting one of those together in the near future!
 
 [<< Part 1: Equipment](Part 1. Equipment) - [Part 2: SD Card Setup >>](Part-2.-SD-Card-Setup)
