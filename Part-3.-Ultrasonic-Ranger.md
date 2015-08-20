@@ -138,4 +138,4 @@ Just open this sketch and upload it to your Yun. Click on the Serial Monitor (ma
 
 Try moving your hand closer to and farther away from the sensor to see if it is working. Then we can move on!
  
-[<< Part 3: Making the Connections](Part-3.-Making-the-Connections) - [Part 4: Putting it all Together >>](Part-4.-Putting-it-all-Together)
+[<< Part 3: Making the Connections](Part-3.-Making-the-Connections) - [Part 4: Putting it All Together >>](Part-4.-Putting-it-All-Together)
