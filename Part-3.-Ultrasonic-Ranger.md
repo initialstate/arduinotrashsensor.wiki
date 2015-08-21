@@ -1,4 +1,4 @@
-![arduinoyuntempsensor](https://cloud.githubusercontent.com/assets/10930201/8793124/8e855d6e-2f37-11e5-8674-5386a7efc721.jpg)
+![yuntrashranger](https://cloud.githubusercontent.com/assets/10930201/9418648/fd44e2be-481a-11e5-9e22-9411fbf7faee.jpg)
 
 We already installed the ultrasonic ranger library. To test the ultrasonic ranger we are going to run a script that prints its measurements to the Arduino IDE's Serial Monitor. Because we can communicate with the Yun over USB _or_ WiFi, there is a different test script for each. 
 
