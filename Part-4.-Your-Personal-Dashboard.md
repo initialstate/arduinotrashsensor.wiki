@@ -10,4 +10,4 @@ Switch to the Waves visualization to better see the history of your sensor data.
 
 This project would have been even better with text alerts - I talk about that in the next section.
 
-[<< Part 4: The Final Sketch](Part-4.-The-Final-Sketch) - [Part 4: If Only - Text Alerts >>](Part-4.-If-Only---Text-Alerts)
+[<< Part 4: The Final Sketch](Part-4.-The-Final-Sketch) - [Part 4: If Only - Text Alerts >>](Part-4.-If-Only.-Text-Alerts)
