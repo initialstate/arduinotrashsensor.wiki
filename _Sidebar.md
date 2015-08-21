@@ -13,4 +13,5 @@
     - [Initial State](Part-4.-Initial-State)
     - [The Final Sketch](Part-4.-The-Final-Sketch)
     - [Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
+    - [If Only - Text Alerts](Part-4.-If-Only---Text-Alerts)
     - [Put it in a Box](Part-4.-Put-it-in-a-Box)
