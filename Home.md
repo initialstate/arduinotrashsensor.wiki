@@ -1,7 +1,7 @@
-#Arduino Trash Sensor
+# Arduino Trash Sensor
 ---
 
-#Introduction
+# Introduction
 
 ![arduinoyuntrashmainpic](https://cloud.githubusercontent.com/assets/10930201/9362507/586fac84-4666-11e5-8d12-ede694502b51.png)
 
@@ -22,4 +22,4 @@ In this step-by-step tutorial, you will:
 - turn captured information into your personal trash dashboard that you can access on your laptop or mobile device
 
 
-[Part 1: Equipment >>](Part 1. Equipment)
+[Part 1: Equipment >>](Part-1.-Equipment)
