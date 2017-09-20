@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 ![Arduino Yun](https://cloud.githubusercontent.com/assets/10930201/8783683/07da6a10-2ee3-11e5-80bd-02e6cb7c3d9e.jpg)
 > _The $55 Arduino Yun_
@@ -11,4 +11,4 @@ A lot of sensors can be difficult to hook up without a large breadboard, and man
 
 > Note: A more "practical" way to implement this project (saving the Yun for a more intensive project and saving you money) would be to use a smaller microcontroller with the popular [ESP8266 WiFi module](https://www.sparkfun.com/products/13678). The problem with these lightweight WiFi modules is that they can't handle the TLS protocol which keeps your data safe during it's transportation over the internet. So, although we're only communicating whether or not the trash is full, other applications could pose a security risk. There is a way around this which involves putting together a router that acts as a sort of device "hub" that can take local data and secure it before shipping it over the internet. I hope to have a tutorial out on putting one of those together in the near future!
 
-[<< Part 1: Equipment](Part 1. Equipment) - [Part 2: SD Card Setup >>](Part-2.-SD-Card-Setup)
+[<< Part 1: Equipment](Part-1.-Equipment) - [Part 2: SD Card Setup >>](Part-2.-SD-Card-Setup)
