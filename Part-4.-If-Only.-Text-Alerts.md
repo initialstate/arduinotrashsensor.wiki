@@ -6,6 +6,4 @@ A Twilio account is easy to setup. Just make sure that you verify the phone numb
 
 If anybody knows why I can't get data posting and texting to work together, please let me know! I'd love to figure it out - I'm sure it's something obvious :stuck_out_tongue_winking_eye:.
 
-> EDIT: Initial State now offers [SMS and email triggers](http://support.initialstate.com/knowledgebase/articles/1137235-triggers-introduction!
-
 [<< Part 4: Your Personal Dashboard](Part-4.-Your-Personal-Dashboard) - [Part 4: Put it in a Box >>](Part-4.-Put-it-in-a-Box)
